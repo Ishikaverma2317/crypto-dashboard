@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Crypto Dashboard</h1>
+
+    <!-- Search & Sort Controls -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by name...">
+      <button id="searchBtn" class="btn">Search</button>
+      <button id="sortMarketBtn" class="btn">Sort by Market Cap</button>
+      <button id="sortChangeBtn" class="btn">Sort by % Change</button>
+    </div>
+
+    <!-- Table -->
+    <div class="table-container">
+      <table id="cryptoTable">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Symbol</th>
+            <th>Current Price (USD)</th>
+            <th>Total Volume</th>
+            <th>Market Cap Change %</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Data rows will be dynamically added here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
